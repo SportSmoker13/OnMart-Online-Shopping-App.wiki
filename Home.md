@@ -1,4 +1,8 @@
 Welcome to the OnMart-Online-Shopping-App wiki!
+
+The OnMart App can be downloaded from:
+https://expo.io/artifacts/3ff126a8-f2e0-402e-bdc2-8166dcc6e9d9
+
 •	For this Project , we are using React Native to create an Android application . React Native is a Java Script framework and HTML/CSS is used for designing the app.
 •	For creating database we are making use of Google Firebase (provided by Google). It helps to create NoSQL Databases and also allows to host the app on an Online platform.
 •	For connecting frontend and backend we make use of Java script as a server side language .
