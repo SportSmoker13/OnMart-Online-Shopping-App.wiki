@@ -14,6 +14,7 @@ https://expo.io/artifacts/3ff126a8-f2e0-402e-bdc2-8166dcc6e9d9
 
 •	Here, the Register pages are used to Register into OnMart and Create OnMart Virtual Shop respectively.
 •	The accounts are protected with the help of Firebase securities.
+
 ![](https://github.com/SportSmoker13/OnMart-Online-Shopping-App/blob/master/pic/p2.jpg)
 
 •	In OnMart, the user gets to choice the shop from his vicinity through which he takes his daily groceries.
